@@ -1,1 +1,1 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+Als opdracht moest ik mijn profile card uit het eerdere semester herontwerpen en alle gegevens inladen doormiddel van API. In deze wiki kun je precies zien hoe ik te werk ben gegaan!
